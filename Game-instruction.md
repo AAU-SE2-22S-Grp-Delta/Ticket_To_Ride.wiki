@@ -14,7 +14,7 @@
 
 ## Preparation:
 
-Each player gets 45 wagons of his color and 4 traincards. On the table there are 5 open traincards and a concealed stack.
+Each player gets 45 wagons of his color. On the table there are 5 open traincards and a concealed stack.
 In the next step, each player gets 3 destination cards, of which at least 2 must be selected.
  
 ## Goal:
